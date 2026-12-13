@@ -1,0 +1,170 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PhishGuard - Stay Safe Online</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <h2 class="logo">PhishGuard</h2>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#learn">Learn</a>
+            <a href="#prevention">Prevention</a>
+            <a href="#quiz">Quiz</a>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+        <h1>Stay Safe from Phishing Attacks</h1>
+
+        <p>
+            Learn how to identify phishing attacks,
+            avoid online scams, and protect your personal information.
+        </p>
+
+        <a href="#learn" class="btn">Start Learning</a>
+    </section>
+
+    <!-- Learn Section -->
+    <section id="learn" class="section">
+        <h2>What is Phishing?</h2>
+
+        <p>
+            Phishing is a cyber attack where criminals
+            trick people into sharing sensitive information
+            such as passwords, bank details, and OTPs.
+        </p>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Email Phishing</h3>
+                <p>
+                    Fake emails that trick users into
+                    clicking harmful links or sharing information.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Smishing</h3>
+                <p>
+                    Fake SMS messages that try to steal
+                    personal or financial information.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Website Phishing</h3>
+                <p>
+                    Fake websites designed to look like
+                    genuine websites to steal login details.
+                </p>
+            </div>
+
+        </div>
+    </section>
+    
+    <!-- Prevention Section -->
+    <section id="prevention" class="section">
+        <h2>How to Stay Safe</h2>
+        <p>Always follow these safety practices:</p>
+
+        <div class="card">
+            <p>✔ Never click suspicious links.</p>
+            <p>✔ Never share your password or OTP.</p>
+            <p>✔ Check the sender's email address.</p>
+            <p>✔ Use strong and unique passwords.</p>
+            <p>✔ Enable two-factor authentication.</p>
+        </div>
+    </section>
+
+   
+<!-- Interactive Quiz Section -->
+<section id="quiz" class="section">
+
+    <h2>Phishing Awareness Quiz</h2>
+
+    <p>Test your knowledge with these 3 questions!</p>
+
+    <form id="quiz-form">
+
+        <div class="quiz-question">
+            <h3>1. What is phishing?</h3>
+
+            <label class="quiz-option">
+                <input type="radio" name="q1" value="a" required>
+                A type of computer hardware
+            </label>
+
+            <label class="quiz-option">
+                <input type="radio" name="q1" value="b">
+                A cyber attack to steal personal information
+            </label>
+
+            <label class="quiz-option">
+                <input type="radio" name="q1" value="c">
+                A programming language
+            </label>
+        </div>
+
+        <div class="quiz-question">
+            <h3>2. You receive an email asking for your OTP. What should you do?</h3>
+
+            <label class="quiz-option">
+                <input type="radio" name="q2" value="a" required>
+                Share the OTP
+            </label>
+
+            <label class="quiz-option">
+                <input type="radio" name="q2" value="b">
+                Ignore the request and report it
+            </label>
+
+            <label class="quiz-option">
+                <input type="radio" name="q2" value="c">
+                Forward it to friends
+            </label>
+        </div>
+
+        <div class="quiz-question">
+            <h3>3. What is Smishing?</h3>
+
+            <label class="quiz-option">
+                <input type="radio" name="q3" value="a" required>
+                Phishing through SMS messages
+            </label>
+
+            <label class="quiz-option">
+                <input type="radio" name="q3" value="b">
+                Phishing through phone calls
+            </label>
+
+            <label class="quiz-option">
+                <input type="radio" name="q3" value="c">
+                A computer virus
+            </label>
+        </div>
+
+        <button type="submit" class="btn">
+            Submit Answers
+        </button>
+
+    </form>
+
+    <div id="quiz-result"></div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
